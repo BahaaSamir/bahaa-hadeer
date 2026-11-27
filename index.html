@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>Bahaa &amp; Hadeer · Engagement Invitation</title>
+  <meta name="description" content="Bahaa and Hadeer invite you to their engagement ceremony on Saturday, 12 December.">
+  <meta property="og:title" content="Bahaa &amp; Hadeer · Engagement Invitation">
+  <meta property="og:description" content="Join us to celebrate our engagement on Saturday, 12 December.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="./assets/fonts/delycost.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="./assets/fonts/forum.woff" as="font" type="font/woff" crossorigin>
+  <script>
+    document.documentElement.dataset.intro = "waiting";
+    // Keep the invitation readable if its deferred script never arrives.
+    window.introWatchdog = setTimeout(function () {
+      if (document.documentElement.dataset.intro === "waiting") {
+        document.documentElement.dataset.intro = "complete";
+      }
+    }, 8000);
+  </script>
+  <link rel="stylesheet" href="./invitation.css">
+  <script src="./invitation.js" defer></script>
+</head>
+<body>
+  <main class="invitation" aria-labelledby="couple">
+    <div class="art" aria-hidden="true">
+      <img class="wash wash-top reveal" src="./assets/wash-top.webp" alt="" width="1900" height="1682">
+      <img class="wash wash-bottom reveal" src="./assets/wash-bottom.webp" alt="" width="1377" height="1669">
+      <div class="botanical-margins">
+        <div class="spray-window left"><img class="bouquet reveal" src="./assets/bouquet-left.webp" alt="" width="715" height="1900"></div>
+        <div class="clear-space"></div>
+        <div class="spray-window right"><img class="bouquet reveal" src="./assets/bouquet-right.webp" alt="" width="779" height="1900"></div>
+      </div>
+    </div>
+    <div class="copy">
+      <h1 id="couple" aria-label="Bahaa and Hadeer">
+        <span class="name bahaa reveal"><span>Bahaa</span></span>
+        <span class="name ampersand reveal"><span>&amp;</span></span>
+        <span class="name hadeer reveal"><span>Hadeer</span></span>
+      </h1>
+      <div class="details">
+        <p class="ceremony reveal">Invite you to<br>their engagement ceremony</p>
+        <p class="date reveal" aria-label="Saturday, 12 December"><span>Sat</span><span>12 / 12</span></p>
+      </div>
+      <a class="directions reveal" href="https://maps.app.goo.gl/rxfaK97zHYm6X8JP9" target="_blank" rel="noopener noreferrer">Get directions</a>
+    </div>
+  </main>
+</body>
+</html>

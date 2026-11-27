@@ -5,23 +5,24 @@
 
   function finish() {
     finished = true;
-    clearTimeout(window.introWatchdog);
     root.dataset.intro = "complete";
   }
 
   if (root.dataset.intro !== "waiting") return;
 
   // A keyboard visitor can use the link immediately, including during the intro.
-  directionLink.addEventListener("focus", finish, { once: true });
+  directionLink.addEventListener("focus", () => {
+    if (root.dataset.intro === "playing") finish();
+  });
   directionLink.addEventListener("animationend", finish, { once: true });
   window.addEventListener("pageshow", event => { if (event.persisted) finish(); });
 
   async function enter() {
     if (!document.fonts) return finish();
     try {
-      await Promise.all([
+      await Promise.allSettled([
         document.fonts.load('1em "Delycost"', "Bahaa & Hadeer"),
-        document.fonts.load('1em "Forum"', "INVITE YOU TO THEIR ENGAGEMENT CEREMONY SAT 12 / GET DIRECTIONS"),
+        document.fonts.load('1em "Forum"', "INVITE YOU TO THEIR ENGAGEMENT CEREMONY SAT 12 / AT 4:00 PM GET DIRECTIONS"),
       ]);
       await document.fonts.ready;
       // Keep the flower entrances coherent on cold caches.
@@ -30,8 +31,7 @@
     } catch {
       return finish();
     }
-    if (finished || root.dataset.intro !== "waiting" || matchMedia("(prefers-reduced-motion: reduce)").matches) return finish();
-    clearTimeout(window.introWatchdog);
+    if (finished || root.dataset.intro !== "waiting" || document.activeElement === directionLink || matchMedia("(prefers-reduced-motion: reduce)").matches) return finish();
     requestAnimationFrame(() => { if (!finished) root.dataset.intro = "playing"; });
   }
   enter();

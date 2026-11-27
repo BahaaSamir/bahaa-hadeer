@@ -58,13 +58,13 @@ h1 { gap: var(--name-gap); font: 400 1rem Delycost, cursive; }
 .ceremony, .date, .event-time, .directions { text-transform: uppercase; }
 .ceremony { font-size: 1.0075rem; line-height: 23.56px; letter-spacing: 2.108px; --delay: 0ms; }
 .schedule { gap: 2px; }
-.event-time { font-size: .8125rem; line-height: 19px; letter-spacing: 1.7px; --delay: 2180ms; }
-.date { display: flex; gap: 18px; font-size: 1.5rem; line-height: 31px; letter-spacing: 1.3px; --delay: 2050ms; }
+.event-time { font-size: .8125rem; line-height: 19px; letter-spacing: 1.7px; --delay: 4220ms; }
+.date { display: flex; gap: 18px; font-size: 1.5rem; line-height: 31px; letter-spacing: 1.3px; --delay: 4090ms; }
 .directions {
   display: inline-flex; align-items: center; justify-content: center; min-height: 44px;
   padding: 10px 20px; border-radius: 80px; color: #fff; background: #d4746b;
   text-decoration: none; font-size: 1.0075rem; line-height: 23.56px; letter-spacing: 2.108px;
-  transition: background-color .2s; --delay: 2310ms;
+  transition: background-color .2s; --delay: 4350ms;
 }
 .directions:hover { background: #b65a53; }
 .directions:focus-visible { outline: 2px solid #743f39; outline-offset: 4px; }

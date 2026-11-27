@@ -22,7 +22,7 @@
     try {
       await Promise.allSettled([
         document.fonts.load('1em "Delycost"', "Bahaa & Hadeer"),
-        document.fonts.load('1em "Forum"', "INVITE YOU TO OUR ENGAGEMENT CEREMONY SAT 12 / AT 4:00 PM GET DIRECTIONS"),
+        document.fonts.load('1em "Forum"', "INVITE YOU TO THEIR ENGAGEMENT CEREMONY SAT 12 / AT 4:00 PM GET DIRECTIONS"),
       ]);
       await document.fonts.ready;
       // Keep the flower entrances coherent on cold caches.

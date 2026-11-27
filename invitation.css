@@ -19,7 +19,6 @@ body { color: #000; background: #fff; font: 400 1rem Forum, Georgia, serif; }
 .invitation {
   --name-gap: 12px;
   --group-gap: 29px;
-  --detail-gap: 14px;
   --clear: 150px;
   --cap-left: 124px;
   --cap-right: 140px;
@@ -45,7 +44,7 @@ body { color: #000; background: #fff; font: 400 1rem Forum, Georgia, serif; }
 .clear-space { flex: 0 0 var(--clear); }
 .left .bouquet { width: 176px; top: 77px; right: 0; --delay: 150ms; }
 .right .bouquet { width: 168px; bottom: 0; left: 0; --delay: 260ms; }
-.copy, h1, .details, .schedule { display: flex; flex-direction: column; align-items: center; }
+.copy, h1, .schedule { display: flex; flex-direction: column; align-items: center; }
 .copy { position: relative; text-align: center; gap: var(--group-gap); }
 h1 { gap: var(--name-gap); font: 400 1rem Delycost, cursive; }
 .name { position: relative; display: block; }
@@ -56,11 +55,10 @@ h1 { gap: var(--name-gap); font: 400 1rem Delycost, cursive; }
 .ampersand > span { top: -62.12%; left: -5%; }
 .hadeer { width: 135px; height: 87.065px; --size: 48.913px; --delay: 630ms; }
 .hadeer > span { top: -13.82%; left: .25%; }
-.details { gap: var(--detail-gap); }
 .ceremony, .date, .event-time, .directions { text-transform: uppercase; }
-.ceremony, .event-time { font-size: .8125rem; line-height: 19px; letter-spacing: 1.7px; --delay: 1910ms; }
+.ceremony { font-size: 1.0075rem; line-height: 23.56px; letter-spacing: 2.108px; --delay: 0ms; }
 .schedule { gap: 2px; }
-.event-time { --delay: 2180ms; }
+.event-time { font-size: .8125rem; line-height: 19px; letter-spacing: 1.7px; --delay: 2180ms; }
 .date { display: flex; gap: 18px; font-size: 1.5rem; line-height: 31px; letter-spacing: 1.3px; --delay: 2050ms; }
 .directions {
   display: inline-flex; align-items: center; justify-content: center; min-height: 44px;
@@ -71,7 +69,7 @@ h1 { gap: var(--name-gap); font: 400 1rem Delycost, cursive; }
 .directions:hover { background: #b65a53; }
 .directions:focus-visible { outline: 2px solid #743f39; outline-offset: 4px; }
 @media (min-width: 1024px) {
-  .invitation { --name-gap: 26px; --group-gap: 38px; --detail-gap: 17.36px;
+  .invitation { --name-gap: 26px; --group-gap: 38px;
     --clear: 640px; --cap-left: 330px; --cap-right: 299px; padding-inline: 24px; }
   .wash-top { width: 805px; }
   .wash-bottom { width: 455px; }
@@ -81,7 +79,7 @@ h1 { gap: var(--name-gap); font: 400 1rem Delycost, cursive; }
   .ampersand { width: 28px; height: 56px; --size: 53.846px; }
   .hadeer { width: 266px; height: 171.551px; --size: 96.377px; }
   .schedule { gap: 2.48px; }
-  .ceremony, .event-time { font-size: 1.0075rem; line-height: 23.56px; letter-spacing: 2.108px; }
+  .event-time { font-size: 1.0075rem; line-height: 23.56px; letter-spacing: 2.108px; }
   .date { gap: 22.32px; font-size: 1.86rem; line-height: 38.44px; letter-spacing: 1.612px; }
 }
 html[data-intro="waiting"] .reveal { opacity: 0; }

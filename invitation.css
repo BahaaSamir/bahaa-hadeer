@@ -55,7 +55,7 @@ h1 { gap: var(--name-gap); font: 400 1rem Delycost, cursive; }
 .ampersand > span { top: -62.12%; left: -5%; }
 .hadeer { width: 135px; height: 87.065px; --size: 48.913px; --delay: 630ms; }
 .hadeer > span { top: -13.82%; left: .25%; }
-.ceremony, .date, .event-time, .directions { text-transform: uppercase; }
+.ceremony, .date, .directions { text-transform: uppercase; }
 .ceremony { font-size: 1.0075rem; line-height: 23.56px; letter-spacing: 2.108px; --delay: 0ms; }
 .schedule { gap: 2px; }
 .event-time { font-size: .8125rem; line-height: 19px; letter-spacing: 1.7px; --delay: 4220ms; }

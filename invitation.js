@@ -22,7 +22,7 @@
     try {
       await Promise.allSettled([
         document.fonts.load('1em "Delycost"', "Bahaa & Hadeer"),
-        document.fonts.load('1em "Forum"', "INVITE YOU TO THEIR ENGAGEMENT CEREMONY SAT 12 / AT 4:00 PM GET DIRECTIONS"),
+        document.fonts.load('1em "Forum"', "INVITE YOU TO OUR ENGAGEMENT CEREMONY SAT 12 / AT 4:00 PM GET DIRECTIONS"),
       ]);
       await document.fonts.ready;
       // Keep the flower entrances coherent on cold caches.
@@ -32,7 +32,11 @@
       return finish();
     }
     if (finished || root.dataset.intro !== "waiting" || document.activeElement === directionLink || matchMedia("(prefers-reduced-motion: reduce)").matches) return finish();
-    requestAnimationFrame(() => { if (!finished) root.dataset.intro = "playing"; });
+    requestAnimationFrame(() => {
+      if (finished) return;
+      root.classList.add("has-written-names");
+      root.dataset.intro = "playing";
+    });
   }
   enter();
 })();
